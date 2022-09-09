@@ -1,5 +1,7 @@
 # Welcome to the WTInstaller wiki!
 
+# The WTInstaller is NO Longer being developed. Please see the [WebTools-NG Wiki](https://github.com/WebTools-NG/WebTools-NG/wiki)
+
 The tools found here will assist you in installing [WebTools](http://forums.plex.tv/discussion/126254), a [Plex Media Server](https://plex.tv/) plugin
 
 To use a downloaded file, look here for the relevant platform:
