@@ -12,4 +12,4 @@ To use a downloaded file, look here for the relevant platform:
 * [Windows](https://github.com/ukdtom/WTInstaller/wiki/Windows)
 
 
-Credits, click [here](https://github.com/ukdtom/WTInstaller/wiki/Credits)
+[Credits](https://github.com/ukdtom/WTInstaller/wiki/Credits)
