@@ -1,3 +1,5 @@
+## WTInstaller Wiki
+
 * [[Home|Home]]
 * [[Asustor|Asustor]]
 * [[QNAP|QNAP]]
